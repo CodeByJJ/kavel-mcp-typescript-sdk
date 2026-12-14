@@ -1,0 +1,16 @@
+{
+  "name": "kavel-mcp-typescript-sdk",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/client.mjs",
+  "types": "./src/client.d.ts",
+  "bin": {
+    "kavel-mcp": "./bin/kavel-mcp.mjs"
+  },
+  "description": "Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card. Zero-dependency typed TypeScript/ESM Streamable HTTP MCP client.",
+  "homepage": "https://www.kavel.ai/",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
